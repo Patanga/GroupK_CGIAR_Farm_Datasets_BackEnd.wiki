@@ -1,6 +1,6 @@
 ## Getting Started
 
-* [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* [Installation Guide](https://github.com/Patanga/GroupK_CGIAR_Farm_Datasets_BackEnd/wiki/Installation-Guide)
 * [API Reference](http://onevcat.github.io/Kingfisher/)
 
 ## Migration Guide
