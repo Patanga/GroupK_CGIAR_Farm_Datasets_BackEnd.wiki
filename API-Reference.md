@@ -4,7 +4,7 @@
 /api/dashboard/groupinglists\
 /api/dashboard/update
 
-#
+
 ## data
 #### get
 /api/data/all_pages\
@@ -63,7 +63,6 @@
 #### post
 #### put
 #### delete
-#
 
 
 ## projectData
