@@ -1,12 +1,18 @@
-| Methods |      Urls Ⅰ      |     Urls Ⅱ    | Actions |
-|---------|:------------------|:-------------- |---------|
-| GET     | /api/dashboard    | /              |         |
-|         |                   | /groupinglists |         |
-|         |                   | /update        |         |
-| GET     | /api/data         | /all_pages     |         |
-|         |                   | /home          |         |
-| GET     | /api/project_data | /              |         |
+| Methods |      Urls Ⅰ      |     Urls Ⅱ               | Actions |
+|---------|:------------------|:--------------------------|---------|
+| GET     | /api/dashboard    | /                         |         |
+|         |                   | /groupinglists            |         |
+|         |                   | /update                   |         |
+| GET     | /api/data         | /all_pages                |         |
+|         |                   | /home                     |         |
+|         |                   | /livelihood               |         |
+|         |                   | /livelihood/tva           |         |
+|         |                   | /livelihood/income_cat    |         |
+|         |                   | /livelihood/annual_value  |         |
+| GET     | /api/project_data | /                         |         |
+|         |                   | ?projectid=xxx            |         |
 
+      
 
 ## data
 #### get
@@ -68,8 +74,5 @@
 #### delete
 
 
-## projectData
-#### get
-/api/project-data\
-/api/project-data?projectid=xxx
+
 
