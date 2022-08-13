@@ -1,8 +1,11 @@
-## dashboard
-#### get
-/api/dashboard\
-/api/dashboard/groupinglists\
-/api/dashboard/update
+| Methods |      Urls Ⅰ      |     Urls Ⅱ    | Actions |
+|---------|:------------------|:-------------- |---------|
+| GET     | /api/dashboard    | /              |         |
+|         |                   | /groupinglists |         |
+|         |                   | /update        |         |
+| GET     | /api/data         | /all_pages     |         |
+|         |                   | /home          |         |
+| GET     | /api/project_data | /              |         |
 
 
 ## data
