@@ -1,3 +1,7 @@
 Welcome to the GroupK_Rhomis_Dashboard_API Wiki!  
 
 This is the API for querying the publicly available RHoMIS data, which can be found [here](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/TFXQJN).
+
+Based on [RHoMIS 2.0 API](https://github.com/l-gorman/rhomis-api). 
+
+The front-end of this project is [GroupK_CGIAR_Farm_Datasets_FrontEnd](https://github.com/Patanga/GroupK_CGIAR_Farm_Datasets_FrontEnd.git).
