@@ -9,7 +9,6 @@
 * [Workflow](https://github.com/Patanga/GroupK_CGIAR_Farm_Datasets_BackEnd/wiki/Workflow)
 * [Tutorials](https://github.com/Patanga/GroupK_CGIAR_Farm_Datasets_BackEnd/wiki/Tutorials)
 * [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
-* [Ask a question](http://stackoverflow.com/search?q=kingfisher)
 * [Submit an issue](https://github.com/Patanga/GroupK_CGIAR_Farm_Datasets_BackEnd/issues/new)
 * [Open a pull request](https://github.com/Patanga/GroupK_CGIAR_Farm_Datasets_BackEnd/compare)
 
