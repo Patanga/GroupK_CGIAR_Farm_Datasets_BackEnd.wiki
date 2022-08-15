@@ -3,12 +3,14 @@
 * [Installation Guide](https://github.com/Patanga/GroupK_CGIAR_Farm_Datasets_BackEnd/wiki/Installation-Guide)
 * [API Reference](https://github.com/Patanga/GroupK_CGIAR_Farm_Datasets_BackEnd/wiki/API-Reference)
 
+
 ## Communication
 
+* [Workflow](https://github.com/onevcat/Kingfisher/compare)
 * [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
 * [Ask a question](http://stackoverflow.com/search?q=kingfisher)
 * [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
-* [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
+
 
 ## Information
 
