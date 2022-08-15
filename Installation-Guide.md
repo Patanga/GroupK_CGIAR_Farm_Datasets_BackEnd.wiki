@@ -9,3 +9,5 @@ To download clone this repository, run the command:
 After cloning the repository, you will need to install the dependencies. This can be done by running the command:
 
 `npm install`
+
+In the main directory (where you find the `app`, `config`, and `test` directories) you could create a `.env` file. In this `.env` file you could define your own environment variables locally.
