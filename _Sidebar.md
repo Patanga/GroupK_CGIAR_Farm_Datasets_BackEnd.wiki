@@ -2,6 +2,7 @@
 
 * [Installation Guide](https://github.com/Patanga/GroupK_CGIAR_Farm_Datasets_BackEnd/wiki/Installation-Guide)
 * [API Reference](https://github.com/Patanga/GroupK_CGIAR_Farm_Datasets_BackEnd/wiki/API-Reference)
+* [Project-Architecture](https://github.com/Patanga/GroupK_CGIAR_Farm_Datasets_BackEnd/wiki/Project-Architecture)
 
 
 ## Communication
