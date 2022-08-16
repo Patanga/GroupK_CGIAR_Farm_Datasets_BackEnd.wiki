@@ -1,19 +1,40 @@
-| Methods |      Urls Ⅰ      |     Urls Ⅱ               | Actions |
-|---------|:------------------|:--------------------------|---------|
-| GET     | /api/dashboard    | /                         |         |
-|         |                   | /groupinglists            |         |
-|         |                   | /update                   |         |
-| GET     | /api/data         | /all_pages                |         |
-|         |                   | /home                     |         |
-|         |                   | /livelihood               |         |
-|         |                   | /livelihood/tva           |         |
-|         |                   | /livelihood/income_cat    |         |
-|         |                   | /livelihood/annual_value  |         |
-| GET     | /api/project_data | /                         |         |
-|         |                   | ?projectid=xxx            |         |
+| Methods |      Urls Ⅰ      |     Urls Ⅱ                   | Actions |
+|---------|:------------------|:------------------------------|---------|
+| GET     | /api/dashboard    | /                             |         |
+|         |                   | /groupinglists                |         |
+|         |                   | /update                       |         |
+| GET     | /api/data         | /all_pages                    |         |
+|         |                   | /home                         |         |
+|         |                   | /livelihood                   |         |
+|         |                   | /livelihood/tva               |         |
+|         |                   | /livelihood/income_cat        |         |
+|         |                   | /livelihood/annual_value      |         |
+|         |                   | /food_security                |         |
+|         |                   | /food_security/hfias          |         |
+|         |                   | /food_security/food_shortage  |         |
+|         |                   | /food_security/hdds           |         |
+|         |                   | /food_security/food_consumed  |         |
+|         |                   | /crops                        |         |
+|         |                   | /crops/land                   |         |
+|         |                   | /crops/cropGrown              |         |
+|         |                   | /crops/cropUsed               |         |
+|         |                   | /crops/cropYields             |         |
+|         |                   | /livestock                    |         |
+|         |                   | /livestock/frequency          |         |
+|         |                   | /livestock/heads              |         |
+|         |                   | /livestock/usages             |         |
+|         |                   | /livestock/breeds             |         |
+|         |                   | /off_farm                     |         |
+|         |                   | /off_farm/income              |         |
+|         |                   | /off_farm/month               |         |
+|         |                   | /off_farm/activity            |         |
+|         |                   | /off_farm/usage               |         |
+|         |                   | /raw_data/:_datatype_         |         |
+| GET     | /api/project_data | /                             |         |
+|         |                   | ?projectid=xxx                |         |
 
       
-
+    
 ## data
 #### get
 /api/data/all_pages\
