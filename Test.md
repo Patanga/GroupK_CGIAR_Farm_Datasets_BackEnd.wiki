@@ -1,3 +1,3 @@
-## Test Configuration
+## Configuration
 
 `.mocharc.json` file
