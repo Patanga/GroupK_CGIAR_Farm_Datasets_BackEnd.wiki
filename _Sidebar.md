@@ -16,5 +16,5 @@
 
 
 ## Information
-* [Change Log]
+* [Change Log](https://github.com/Patanga/GroupK_CGIAR_Farm_Datasets_BackEnd/wiki/Change-Log)
 <!-- * [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md) -->
